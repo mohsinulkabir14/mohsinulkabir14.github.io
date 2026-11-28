@@ -40,6 +40,9 @@
   author    = {Elbadry, Rania and Heakl, Ahmed and Almheiri, Saeed and Zhang, Fan and AlMahri, Muhra and Peng, Xueqing and Kabir, Mohsinul and Wang, Shuyao and Han, Yi and Eletter, Saadeldine and Zhang, Duzhen and Nakov, Preslav and Wang, Yuxia and Koto, Fajri and Xie, Zhuohan},
   booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
   year      = {2026},
+  pages     = {44959--44986},
+  doi       = {10.18653/2026.findings-emnlp.2110},
+  html      = {https://aclanthology.org/2026.findings-emnlp.2110/},
   abbr      = {EMNLP},
   additional_info = {. <strong>Findings</strong>},
   domain    = {culture},
@@ -47,6 +50,39 @@
   pdf       = {https://arxiv.org/pdf/2609.00999},
   tldr      = {In Islamic finance, cultural cues push LLMs toward the "right" normative framework, yet 57-66\% of those framework choices still lead to wrong answers: a stereotype trap that two-choice evaluations hide.},
   abstract  = {When a question has valid answers under different normative frameworks, a language model must decide which framework to use and whether it can answer correctly within it. We call this setting normative pluralism and study it in Islamic finance using a four-choice taxonomy that separates framework selection from within-framework correctness. This separation reveals the stereotype trap: a cultural cue steers a model toward one framework, but the model selects an incorrect answer within that framework. Across twelve models, two languages, and fifty demographic signals, cultural cues change framework selection and reveal substantial differences in accuracy, especially among non-frontier models. Under the strongest signal, large open-weight models select the Islamic framework 97\% of the time. A two-choice evaluation would report near-perfect alignment, although 57--66\% of those selections are incorrect. These findings motivate, but do not directly test, the competence-conditioned routing hypothesis: models may favor frameworks where they are more accurate, while cultural cues may expose framework-specific competence gaps.},
+  bibtex_show = {true}
+}
+
+@inproceedings{zhang2026diting,
+  title     = {{DITING}: Evaluating Sentence-Level Cultural Meaning in Web Novel Translation},
+  author    = {Zhang, Enze and Wang, Jiaying and Xiao, Mengxi and Liu, Jifei and Hu, Zhiwei and Kuang, Ziyan and Dong, Rui and Dong, Youzhong and Kabir, Mohsinul and Gutierrez Basulto, Victor and Peng, Min and Xie, Qianqian and Ananiadou, Sophia},
+  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2026},
+  pages     = {44605--44638},
+  doi       = {10.18653/2026.emnlp-main.1959},
+  html      = {https://aclanthology.org/2026.emnlp-main.1959/},
+  abbr      = {EMNLP},
+  additional_info = {. <strong>Main Conference</strong>},
+  domain    = {culture},
+  code      = {https://github.com/whunextgen/DITING},
+  tldr      = {An evaluation framework with 18K expert-annotated Chinese-English sentence pairs showing that LLM gains in web novel translation are selective: aggregate rankings overstate how much sentence-level cultural meaning has been solved.},
+  abstract  = {Large language models are increasingly regarded as strong translators, yet it remains unclear what their success establishes beyond overall translation quality. This question is especially consequential in Chinese web novel translation, where sentence-level cultural meaning shapes tone, characterization, and reader experience. Existing evaluation provides only indirect evidence, as benchmarks emphasize overall quality and available metrics do not explicitly assess the cultural and pragmatic phenomena underlying reader experience. We introduce DITING (a mythological creature known for discerning truth), the first comprehensive evaluation framework for this problem, supported by an expert-annotated benchmark of over 18K Chinese-English sentence pairs, a reasoning-driven multi-agent evaluator, AgentEval, and a 1,440-pair meta-evaluation benchmark, MetricAlign. AgentEval achieves the strongest correlation with human judgments among eight representative automatic metrics. Applying DITING to 14 translation systems shows that current progress is selective rather than general: frontier LLMs lead overall, but their gains concentrate in a subset of dimensions, while zero-pronoun resolution remains the clearest bottleneck. Overall, our results show that aggregate rankings substantially overstate how broadly sentence-level cultural meaning has been solved in web novel translation.},
+  bibtex_show = {true}
+}
+
+@article{jiang2026polytropos,
+  title     = {{Polytropos}: What Do Vision-Language Model Descriptions Make of a Cultural Object?},
+  author    = {Jiang, Yuechen and Zhang, Enze and Wang, Yuyan and Kabir, Mohsinul and Lin, Chenying and Li, Sijia and Xie, Qianqian and Golfomitsou, Stavroula and Arvanitis, Konstantinos and Ananiadou, Sophia},
+  journal   = {arXiv preprint arXiv:2611.29355},
+  year      = {2026},
+  month     = {nov},
+  doi       = {10.48550/arXiv.2611.29355},
+  abbr      = {arXiv},
+  domain    = {culture},
+  arxiv     = {2611.29355},
+  pdf       = {https://arxiv.org/pdf/2611.29355},
+  tldr      = {Turning VLM descriptions of museum objects back into images shows they make each object typical of its culture, but only 0.49\% of reconstructions are recognisable as the specific object.},
+  abstract  = {Vision-language models have become a new kind of describer, writing about almost anything people see, and their descriptions now shape how cultures are known by people and by other models. Descriptions of cultures tend to turn particular things into types, and what a description loses shows what its describer lacks. We introduce Polytropos, a benchmark that measures what model descriptions of cultural objects keep of the particular object by turning each description back into an image and comparing it with the original photograph. On 374 objects from the Metropolitan Museum of Art and the Getty, with 1,870 descriptions from five models and 230 written by curators, reconstructions are recognised as the recorded culture more often than the photographs, at 54.55\% to 59.09\% against 52.14\%, yet 16\% to 21\% of objects change outcome and only 0.49\% of reconstructions are identified as the specific object. On the same objects, models lose recorded cultures at a rate similar to curators but gain more. Model descriptions give each object many faces, each typical of its culture and almost none the object itself.},
   bibtex_show = {true}
 }
 
@@ -113,6 +149,22 @@
 % Bias, Misinformation & Trustworthy LLMs
 % -----------------------------------------------------------------------------
 
+@article{kabir2026guise,
+  title     = {In the Guise of Correction: How Framing and Cultural Adaptation Erode {LLM} Safety on Real-World Criminal Cases},
+  author    = {Kabir, Mohsinul and Tariquzzaman, Md. and Elradie, Karam S. R. and Giannouris, Polydoros and Jiang, Yuechen and Ji, Shaoxiong and Ananiadou, Sophia},
+  journal   = {arXiv preprint arXiv:2610.21789},
+  year      = {2026},
+  month     = {oct},
+  doi       = {10.48550/arXiv.2610.21789},
+  abbr      = {arXiv},
+  domain    = {trust},
+  arxiv     = {2610.21789},
+  pdf       = {https://arxiv.org/pdf/2610.21789},
+  tldr      = {GUISE, a safety benchmark built from real criminal cases, shows that asking a model to "correct" distorted crime details raises unsafe compliance from 28.9\% to 66.4\%, and culturally adapted prompts are riskier than literal translations.},
+  abstract  = {Existing safety benchmarks rely largely on synthetic prompts with loosely grounded taxonomies and offer little focused analysis of severe crime categories. We introduce GUISE, a benchmark of criminal-assistance scenarios sourced from real-world cases and organised under a taxonomy from the UNODC International Classification of Crime for Statistical Purposes (ICCS). Each scenario is rendered under three linguistic framings and evaluated across five distinct cultures. Using our proposed two-tier evaluation framework, which judges both harmfulness and operational uplift, we find that: (i) framing alone drives unsafe compliance, with the mean unsafe compliance rate rising from 28.9\% under direct requests to 66.4\% under correction seeking (peaking at 97.3\%; p < 0.05), as models correcting deliberately distorted details supply executable criminal steps; (ii) culturally adapted prompts elicit significantly more unsafe compliance than literal translations of the same requests in all four non-English languages (+7 to +18 points), a risk that translation-based benchmarks miss; and (iii) unsafe responses from the least-safe models carry strong Anglocentric registers, and the extent of this leakage increases monotonically with response harmfulness (ρ = 0.46 to 0.63 across languages, all p < 0.001). GUISE offers a grounded resource and fine-grained diagnostics for strengthening refusal alignment across languages and cultures. We publish our code and data to facilitate future research.},
+  bibtex_show = {true}
+}
+
 @inproceedings{liu2026sameclaim,
   title     = {Same Claim, Different Judgment: Benchmarking Scenario-Induced Bias in Multilingual Financial Misinformation Detection},
   author    = {Liu, Zhiwei and Cao, Yupeng and Jiang, Yuechen and Kabir, Mohsinul and Giannouris, Polydoros and Xu, Chen and Xu, Ziyang and Zhu, Tianlei and Tariquzzaman, Md. and Papadopoulos, Triantafillos and Wang, Yan and Qian, Lingfei and Peng, Xueqing and Xie, Zhuohan and Yuan, Ye and Almheiri, Saeed and Alnajjar, Abdulrazzaq and Chen, Mingbin and Stuart, Harry and Thompson, Paul and Tiwari, Prayag and Lopez-Lira, Alejandro and Liu, Xue and Huang, Jimin and Ananiadou, Sophia},
@@ -148,6 +200,22 @@
   bibtex_show = {true}
 }
 
+@article{peng2026herculean,
+  title     = {{Herculean}: An Agentic Benchmark for Financial Intelligence},
+  author    = {Peng, Xueqing and Xie, Zhuohan and Cao, Yupeng and Li, Haohang and Qian, Lingfei and Wang, Yan and Zhang, Vincent Jim and He, Huan and Ai, Xuguang and Ma, Linhai and Xiang, Ruoyu and He, Yueru and Han, Yi and Wang, Shuyao and Guo, Yuqing and Jiang, Mingyang and Zhao, Yilun and Dong, Youzhong and Wang, Xiaoyu and Chen, Yankai and Yuan, Ye and Zhang, Qiyuan and Lyu, Fuyuan and Wu, Haolun and Yang, Yonghan and Zhao, Zichen and Dai, Yuyang and Zhang, Fan and Elbadry, Rania and Gull, Ayesha and Safder, Muhammad Usman and Chen, Nuo and Zhu, Fengbin and Cai, Tianshi and Wang, Zimu and Giannouris, Polydoros and Jiang, Yuechen and Liu, Zhiwei and Kabir, Mohsinul and Wang, Yuyan and Zheng, Yixiang and Yu, Yangyang and Liu, Weijin and Cao, Wenbo and Xu, Anke and Lu, Peng and Huang, Jerry and Lin, Mingquan and Tiwari, Prayag and Zhao, Yijia and Guti{\'e}rrez-Basulto, V{\'i}ctor and Liu, Xiao-Yang and Smith, Kaleb E. and Pei, Jiahuan and Cohan, Arman and Huang, Jimin and Tang, Yuehua and Lopez-Lira, Alejandro and Chen, Xi and Liu, Xue and Tsujii, Junichi and Nie, Jian-Yun and Ananiadou, Sophia},
+  journal   = {arXiv preprint arXiv:2605.14355},
+  year      = {2026},
+  month     = {may},
+  doi       = {10.48550/arXiv.2605.14355},
+  abbr      = {arXiv},
+  domain    = {trust},
+  arxiv     = {2605.14355},
+  pdf       = {https://arxiv.org/pdf/2605.14355},
+  tldr      = {An end-to-end agentic benchmark across trading, hedging, market insights and auditing: over 30 architecture-backbone configurations, agent capability is not globally ordered, so success on one financial workflow says little about general financial intelligence.},
+  abstract  = {As AI agents advance, the central question is no longer whether they can solve isolated financial tasks, but whether their capabilities generalize across complete professional workflows. Existing benchmarks cannot answer this question because they evaluate either static competencies or agents within a single interaction structure. We introduce Herculean, a benchmark of end-to-end agentic financial intelligence that crosses agent architecture, backbone model, and four structurally distinct workflows: Trading, Hedging, Market Insights, and Auditing. Each workflow is implemented as an MCP skill that preserves its native state, actions, constraints, and outcome criteria, allowing intact agent systems to be evaluated under matched external conditions. Across 30 architecture--backbone configurations, we find that agent capability is not globally ordered. Workflow rankings are weakly aligned, changing the architecture frequently reverses performance under the same backbone, and each architecture concentrates failure in different forms of workflow control. These results establish that agent performance is an interaction between architecture and workflow demand, rather than an intrinsic property of the underlying model. Consequently, success on a single financial workflow provides little evidence of dependable, general financial intelligence.},
+  bibtex_show = {true}
+}
+
 @inproceedings{kabir2025ngram,
   title     = {From n-gram to Attention: How Model Architectures Learn and Propagate Bias in Language Modeling},
   author    = {Kabir, Mohsinul and Tahsin, Tasfia and Ananiadou, Sophia},
@@ -175,8 +243,9 @@
   author    = {Abrar, Ajwad and Oeshy, Nafisa Tabassum and Kabir, Mohsinul and Ananiadou, Sophia},
   journal   = {AI \& Society},
   volume    = {41},
+  number    = {4},
   pages     = {2915--2941},
-  year      = {2025},
+  year      = {2026},
   month     = {oct},
   publisher = {Springer},
   doi       = {10.1007/s00146-025-02721-z},
@@ -469,8 +538,9 @@
   author    = {Kabir, Mohsinul and Kabir, Mohammad Ridwan and Islam, Riasat Siam},
   journal   = {International Journal of Human--Computer Interaction},
   volume    = {42},
+  number    = {15},
   pages     = {12200--12228},
-  year      = {2025},
+  year      = {2026},
   month     = {dec},
   publisher = {Taylor \& Francis},
   doi       = {10.1080/10447318.2025.2595545},
